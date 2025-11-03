@@ -1,0 +1,390 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  padding-top: 60px;
+}
+
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+nav {
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  padding: 5px 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 50px;
+  background-color: #333;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body:not(.dark-mode) nav {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+body:not(.dark-mode) nav a {
+  color: #333;
+}
+
+body:not(.dark-mode) nav a:hover {
+  color: #007bff; 
+}
+
+body.dark-mode nav {
+  background-color: #333;
+  color: #39FF14;
+}
+
+body.dark-mode nav a {
+  color: #39FF14;
+}
+
+body.dark-mode nav a:hover {
+  color: #39FF14;
+}
+
+/* navbar List styles */
+nav ul {
+  display: flex;
+  list-style-type: none; 
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  padding: 10px 20px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* stack vertical on phones */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav li {
+    padding: 10px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#intro {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode #intro {
+  background-color: #222; 
+  color: #39FF14; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#intro h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+body.dark-mode #intro h2,
+body.dark-mode #intro p {
+  color: #39FF14;
+}
+
+
+button.toggle-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+  transition: background-color 0.3s ease;
+}
+
+button.toggle-btn:hover {
+  background-color: #0056b3;
+}
+
+body.dark-mode {
+  background-color: #000;
+  color: #39FF14;
+}
+
+body.dark-mode h1, body.dark-mode h2 {
+  color: #39FF14;
+  text-shadow: 0 0 5px #39FF14, 0 0 10px #39FF14, 0 0 20px #39FF14;
+}
+
+body.dark-mode .toggle-btn {
+  background-color: #2a2a2a;
+  color: #39FF14; 
+  border: 2px solid #39FF14;
+  box-shadow: 0 0 5px #39FF14, 0 0 10px #39FF14;
+}
+
+body.dark-mode .toggle-btn:hover {
+  background-color: #1a1a1a; 
+  box-shadow: 0 0 10px #39FF14, 0 0 20px #39FF14;
+}
+
+
+#projects {
+  margin-top: 40px;
+}
+
+.projects-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+
+.project-card {
+  background-color: #fff; 
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  color: #007bff;
+  border: 2px solid #007bff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+.project-card p {
+  color: #007bff;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: #007bff;
+  transition: color 0.3s ease;
+}
+
+.project-card a:hover {
+  color: #a9a9a9; 
+  text-decoration: underline;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 15px #007bff, 0 0 30px #007bff; /* Blue glow on hover */
+}
+
+
+body.dark-mode .project-card {
+  background-color: #222;
+  color: #39FF14;
+  border: 2px solid #39FF14;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); 
+}
+
+body.dark-mode .project-card h3,
+body.dark-mode .project-card p {
+  color: #39FF14; 
+  
+}
+
+body.dark-mode .project-card a {
+  color: #39FF14; 
+}
+body.dark-mode .project-card a:hover {
+  color: #a9a9a9; 
+}
+
+body.dark-mode .project-card:hover {
+  transform: translateY(-10px); 
+  box-shadow: 0 0 15px #39FF14, 0 0 30px #39FF14; 
+}
+
+
+
+#skills ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#skills li {
+  background-color: #fff; 
+  color: #007bff; 
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 2px solid #007bff; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills li:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #007bff, 0 0 30px #007bff; 
+}
+
+
+body.dark-mode #skills li {
+  background-color: #222; 
+  color: #39FF14; 
+  border: 2px solid #39FF14; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); 
+}
+
+body.dark-mode #skills li:hover {
+  transform: scale(1.1); 
+  box-shadow: 0 0 15px #39FF14, 0 0 30px #39FF14;
+}
+
+
+#contact ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+
+#contact a {
+  color: #007bff; 
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#contact a:hover {
+  color: #0056b3; 
+  text-decoration: underline;
+}
+
+
+body.dark-mode #contact a {
+  color: #39FF14; 
+  text-decoration: none;
+}
+
+body.dark-mode #contact a:hover {
+  color: #a9a9a9; 
+  text-decoration: underline;
+}
+
+
+
+@media (max-width: 768px) {
+  nav {
+    height: 80px; 
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .navbar-links a {
+    font-size: 18px;  
+    padding: 12px 0;  
+    width: 100%;  
+    text-align: center;
+  }
+
+
+body {
+  margin-top: 80px; 
+}
+
+  .projects-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: 300px;
+    margin: 10px 0;
+  }
+
+  #skills ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #skills li {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  #contact ul {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  #contact li {
+    margin: 15px 0;
+  }
+
+  body.dark-mode {
+    background-color: #000;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  
+  .projects-cards {
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  }
+
+  .project-card {
+    width: 45%;
+  }
+
+  #skills li {
+    width: 45%;
+  }
+}
